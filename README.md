@@ -106,5 +106,3 @@ python scenarios/3_retrieval.py
 -   **Custom Implementations:** Due to modularity shifts in LangChain v0.3, this project features custom implementations of **Interleaved Hybrid Fusion** and **Standardized Candidate Reranking** to ensure evaluation fairness.
 -   **Language Bias:** Reranking models trained on English datasets (e.g., MS MARCO) can be counter-productive for Indonesian RAG systems.
 
----
-*Developed by Abimanyu — AI/ML Research Portfolio for Apple Developer Academy 2025.*
