@@ -1,0 +1,23 @@
+# Python environment
+venv/
+.venv/
+__pycache__/
+*.pyc
+
+# Database (Sangat besar & tidak perlu diupload)
+vector_stores/
+baseline_chroma_db/
+*.sqlite3
+
+# Data (Jika PDF kamu bersifat rahasia/internal)
+data/sop_eksternal/*.pdf
+data/brand_guidelines/*.pdf
+data/lessons_learned/*.pdf
+
+# System files
+.DS_Store
+Thumbs.db
+
+# IDE files
+.vscode/
+.idea/
